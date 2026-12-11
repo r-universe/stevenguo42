@@ -1,5 +1,8 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/stevenguo42/stevenguo42.r-universe.dev
 	branch = HEAD
+[submodule "ipumsfast"]
+	path = ipumsfast
+	url = https://github.com/StevenGuo42/ipumsfast
+	branch = r-release
